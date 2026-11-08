@@ -112,3 +112,10 @@ question answered through the installed launcher in 17 s. One note for the
 script, not the installer: driven from a scheduled task rather than the
 Sandbox's LogonCommand, it cannot give Pi's window focus and skips typing;
 the question was asked through `mirror.cmd -p` instead.
+
+**Held by 0.40.1 (2026-11-07):** the contract passed 21/21 against `mirror-mind@0.40.1` and 35/35
+with `-ThenUpdateToLatest` from the 2.0.2 pin (0.40.0 updating itself to 0.40.1 on Windows).
+0.40.1 changes only how the plugin's hook wrappers and MCP locator read `MIRROR_BIN` (absolute
+paths only, the `C:/` form included, CR197); the installer sets `PATH` and `MIRROR_NODE`, never
+`MIRROR_BIN`, so nothing it relies on moved. The pin stays at 0.40.0: an installed Mirror takes
+0.40.1 through `/mm-update`.
