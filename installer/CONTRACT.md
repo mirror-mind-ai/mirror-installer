@@ -119,3 +119,9 @@ with `-ThenUpdateToLatest` from the 2.0.2 pin (0.40.0 updating itself to 0.40.1 
 paths only, the `C:/` form included, CR197); the installer sets `PATH` and `MIRROR_NODE`, never
 `MIRROR_BIN`, so nothing it relies on moved. The pin stays at 0.40.0: an installed Mirror takes
 0.40.1 through `/mm-update`.
+
+**Held by 0.44.0 (2026-11-09):** after four releases in two days (0.41.0 to 0.44.0, personas in the
+core and the host: routing by subject, read, edit, create, delete; no schema change, no migration),
+the contract passed 21/21 against `mirror-mind@0.44.0` and 35/35 with `-ThenUpdateToLatest` from the
+2.0.2 pin (0.40.0 updating itself across all four to 0.44.0 on Windows). Nothing the installer
+relies on moved; the pin stays at 0.40.0.
