@@ -125,3 +125,11 @@ core and the host: routing by subject, read, edit, create, delete; no schema cha
 the contract passed 21/21 against `mirror-mind@0.44.0` and 35/35 with `-ThenUpdateToLatest` from the
 2.0.2 pin (0.40.0 updating itself across all four to 0.44.0 on Windows). Nothing the installer
 relies on moved; the pin stays at 0.40.0.
+
+**Held by 0.44.1 (2026-11-17):** 0.44.1 answers `-h`/`--help` after any command with its usage and
+runs nothing (PR #60 for `runtime`, CR215 for every other family, the hook path exempt by name), and
+a Mirror load no longer moves a host's Conversation to another Journey (CR216); no schema change, no
+migration. The contract passed 21/21 against `mirror-mind@0.44.1` and 35/35 with
+`-ThenUpdateToLatest` from the 2.0.2 pin (0.40.0 updating itself to 0.44.1 on Windows). The
+installer and its launchers never pass a help flag, so nothing they rely on moved; the pin stays at
+0.40.0.
