@@ -133,3 +133,9 @@ migration. The contract passed 21/21 against `mirror-mind@0.44.1` and 35/35 with
 `-ThenUpdateToLatest` from the 2.0.2 pin (0.40.0 updating itself to 0.44.1 on Windows). The
 installer and its launchers never pass a help flag, so nothing they rely on moved; the pin stays at
 0.40.0.
+
+**Held by 0.44.2 (2026-11-30):** 0.44.2 adds one read for hosts, `readJourney` (a Journey's
+content whole, CR217), beside an unchanged tree; no schema change, no migration. The contract passed
+21/21 against `mirror-mind@0.44.2` and 35/35 with `-ThenUpdateToLatest` from the 2.0.2 pin (0.40.0
+updating itself to 0.44.2 on Windows). Nothing the installer relies on moved; the pin stays at
+0.40.0.
